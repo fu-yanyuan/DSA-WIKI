@@ -305,6 +305,16 @@ When the user solves a pending problem:
 4. Update all relevant pattern and concept pages
 5. Append to `log.md`
 
+### Pattern Enrichment
+
+Triggered when the user asks to enrich, fill, or complete a pattern page from `/raw/list/`.
+
+1. Treat the raw list as taxonomy and reference material, not as a request to register problems
+2. Update only the pattern page's conceptual sections: When to recognize, Template, Variants, and Common mistakes
+3. Keep the Problems table limited to pages that already exist in `/wiki/problems/`
+4. Do not create problem pages, pending stubs, or new Problems-table rows unless the user explicitly asks to ingest, register, backfill, or add problems as pending
+5. Update `last_updated` and append to `log.md`
+
 ### Lint
 
 Triggered when the user asks for a health check.
