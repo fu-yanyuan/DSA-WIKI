@@ -1,0 +1,409 @@
+key	title	lc_difficulty	patterns	source_refs	curated_for	personal_difficulty	status	backfill	notes
+lc:0002	Add Two Numbers	—	11.1.8	raw/list/11_linked-list-trees-backtracking.md#11.1.8	—	—	—	—	—
+lc:0017	Letter Combinations of a Phone Number	—	11.4.1	raw/list/11_linked-list-trees-backtracking.md#11.4.1	—	—	—	—	—
+lc:0019	Remove Nth Node From End of List	—	11.1.5	raw/list/11_linked-list-trees-backtracking.md#11.1.5	—	—	—	—	—
+lc:0021	Merge Two Sorted Lists	—	11.1.8	raw/list/11_linked-list-trees-backtracking.md#11.1.8	—	—	—	—	—
+lc:0022	Generate Parentheses	—	11.4.4	raw/list/11_linked-list-trees-backtracking.md#11.4.4	—	—	—	—	—
+lc:0023	Merge k Sorted Lists	—	11.1.9	raw/list/11_linked-list-trees-backtracking.md#11.1.9	—	—	—	—	—
+lc:0024	Swap Nodes in Pairs	—	11.1.4	raw/list/11_linked-list-trees-backtracking.md#11.1.4	—	—	—	—	—
+lc:0025	Reverse Nodes in k-Group	—	11.1.4	raw/list/11_linked-list-trees-backtracking.md#11.1.4	—	—	—	—	—
+lc:0037	Sudoku Solver	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:0039	Combination Sum	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:0040	Combination Sum II	—	11.4.6	raw/list/11_linked-list-trees-backtracking.md#11.4.6	—	—	—	—	—
+lc:0046	Permutations	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:0047	Permutations II	—	11.4.6	raw/list/11_linked-list-trees-backtracking.md#11.4.6	—	—	—	—	—
+lc:0051	N-Queens	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:0052	N-Queens II	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:0061	Rotate List	—	11.1.5	raw/list/11_linked-list-trees-backtracking.md#11.1.5	—	—	—	—	—
+lc:0077	Combinations	—	11.4.4	raw/list/11_linked-list-trees-backtracking.md#11.4.4	—	—	—	—	—
+lc:0078	Subsets	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:0079	Word Search	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0082	Remove Duplicates from Sorted List II	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:0083	Remove Duplicates from Sorted List	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:0086	Partition List	—	11.1.7	raw/list/11_linked-list-trees-backtracking.md#11.1.7	—	—	—	—	—
+lc:0090	Subsets II	—	11.4.6	raw/list/11_linked-list-trees-backtracking.md#11.4.6	—	—	—	—	—
+lc:0092	Reverse Linked List II	—	11.1.4	raw/list/11_linked-list-trees-backtracking.md#11.1.4	—	—	—	—	—
+lc:0093	Restore IP Addresses	—	11.4.3	raw/list/11_linked-list-trees-backtracking.md#11.4.3	—	—	—	—	—
+lc:0094	Binary Tree Inorder Traversal	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:0098	Validate Binary Search Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0099	Recover Binary Search Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0100	Same Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0101	Symmetric Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0102	Binary Tree Level Order Traversal	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0103	Binary Tree Zigzag Level Order Traversal	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0104	Maximum Depth of Binary Tree	—	11.2.2|11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.2|raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0105	Construct Binary Tree from Preorder and Inorder Traversal	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:0106	Construct Binary Tree from Inorder and Postorder Traversal	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:0107	Binary Tree Level Order Traversal II	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0108	Convert Sorted Array to Binary Search Tree	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:0109	Convert Sorted List to Binary Search Tree	—	11.2.14	raw/list/11_linked-list-trees-backtracking.md#11.2.14	—	—	—	—	—
+lc:0110	Balanced Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0111	Minimum Depth of Binary Tree	—	11.2.2|11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.2|raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0112	Path Sum	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:0113	Path Sum II	—	11.2.7	raw/list/11_linked-list-trees-backtracking.md#11.2.7	—	—	—	—	—
+lc:0114	Flatten Binary Tree to Linked List	—	11.2.14	raw/list/11_linked-list-trees-backtracking.md#11.2.14	—	—	—	—	—
+lc:0116	Populating Next Right Pointers in Each Node	—	11.2.14	raw/list/11_linked-list-trees-backtracking.md#11.2.14	—	—	—	—	—
+lc:0117	Populating Next Right Pointers in Each Node II	—	11.2.14	raw/list/11_linked-list-trees-backtracking.md#11.2.14	—	—	—	—	—
+lc:0124	Binary Tree Maximum Path Sum	—	11.2.6	raw/list/11_linked-list-trees-backtracking.md#11.2.6	—	—	—	—	—
+lc:0126	Word Ladder II	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0129	Sum Root to Leaf Numbers	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:0131	Palindrome Partitioning	—	11.4.3	raw/list/11_linked-list-trees-backtracking.md#11.4.3	—	—	—	—	—
+lc:0138	Copy List with Random Pointer	—	11.1.11	raw/list/11_linked-list-trees-backtracking.md#11.1.11	—	—	—	—	—
+lc:0140	Word Break II	—	11.4.3	raw/list/11_linked-list-trees-backtracking.md#11.4.3	—	—	—	—	—
+lc:0141	Linked List Cycle	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:0142	Linked List Cycle II	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:0143	Reorder List	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:0144	Binary Tree Preorder Traversal	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:0145	Binary Tree Postorder Traversal	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:0146	LRU Cache	—	11.1.10	raw/list/11_linked-list-trees-backtracking.md#11.1.10	—	—	—	—	—
+lc:0147	Insertion Sort List	—	11.1.3	raw/list/11_linked-list-trees-backtracking.md#11.1.3	—	—	—	—	—
+lc:0148	Sort List	—	11.1.9	raw/list/11_linked-list-trees-backtracking.md#11.1.9	—	—	—	—	—
+lc:0156	Binary Tree Upside Down	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0160	Intersection of Two Linked Lists	—	11.1.7	raw/list/11_linked-list-trees-backtracking.md#11.1.7	—	—	—	—	—
+lc:0173	Binary Search Tree Iterator	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0199	Binary Tree Right Side View	—	11.2.2|11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.2|raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0203	Remove Linked List Elements	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:0206	Reverse Linked List	—	11.1.4	raw/list/11_linked-list-trees-backtracking.md#11.1.4	—	—	—	—	—
+lc:0212	Word Search II	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0215	Kth Largest Element in an Array	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:0216	Combination Sum III	—	11.4.4	raw/list/11_linked-list-trees-backtracking.md#11.4.4	—	—	—	—	—
+lc:0222	Count Complete Tree Nodes	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0226	Invert Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0230	Kth Smallest Element in a BST	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0234	Palindrome Linked List	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:0235	Lowest Common Ancestor of a Binary Search Tree	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:0236	Lowest Common Ancestor of a Binary Tree	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:0237	Delete Node in a Linked List	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:0247	Strobogrammatic Number II	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0248	Strobogrammatic Number III	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0250	Count Univalue Subtrees	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0254	Factor Combinations	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:0255	Verify Preorder Sequence in Binary Search Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0257	Binary Tree Paths	—	11.2.7	raw/list/11_linked-list-trees-backtracking.md#11.2.7	—	—	—	—	—
+lc:0267	Palindrome Permutation II	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:0270	Closest Binary Search Tree Value	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0272	Closest Binary Search Tree Value II	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0282	Expression Add Operators	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0285	Inorder Successor in BST	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0287	Find the Duplicate Number	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:0291	Word Pattern II	—	11.4.3	raw/list/11_linked-list-trees-backtracking.md#11.4.3	—	—	—	—	—
+lc:0297	Serialize and Deserialize Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0298	Binary Tree Longest Consecutive Sequence	—	11.2.2|11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.2|raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0301	Remove Invalid Parentheses	—	11.4.4	raw/list/11_linked-list-trees-backtracking.md#11.4.4	—	—	—	—	—
+lc:0310	Minimum Height Trees	—	11.3.6	raw/list/11_linked-list-trees-backtracking.md#11.3.6	—	—	—	—	—
+lc:0314	Binary Tree Vertical Order Traversal	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0320	Generalized Abbreviation	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:0328	Odd Even Linked List	—	11.1.7	raw/list/11_linked-list-trees-backtracking.md#11.1.7	—	—	—	—	—
+lc:0331	Verify Preorder Serialization of a Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0333	Largest BST Subtree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0337	House Robber III	—	11.2.12	raw/list/11_linked-list-trees-backtracking.md#11.2.12	—	—	—	—	—
+lc:0366	Find Leaves of Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0369	Plus One Linked List	—	11.1.8	raw/list/11_linked-list-trees-backtracking.md#11.1.8	—	—	—	—	—
+lc:0382	Linked List Random Node	—	11.1.11	raw/list/11_linked-list-trees-backtracking.md#11.1.11	—	—	—	—	—
+lc:0404	Sum of Left Leaves	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:0411	Minimum Unique Word Abbreviation	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0426	Convert Binary Search Tree to Sorted Doubly Linked List	—	11.2.14	raw/list/11_linked-list-trees-backtracking.md#11.2.14	—	—	—	—	—
+lc:0427	Construct Quad Tree	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:0428	Serialize and Deserialize N-ary Tree	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:0429	N-ary Tree Level Order Traversal	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:0430	Flatten a Multilevel Doubly Linked List	—	11.1.11	raw/list/11_linked-list-trees-backtracking.md#11.1.11	—	—	—	—	—
+lc:0431	Encode N-ary Tree to Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0432	All O`one Data Structure	—	11.1.10	raw/list/11_linked-list-trees-backtracking.md#11.1.10	—	—	—	—	—
+lc:0437	Path Sum III	—	11.2.7	raw/list/11_linked-list-trees-backtracking.md#11.2.7	—	—	—	—	—
+lc:0445	Add Two Numbers II	—	11.1.8	raw/list/11_linked-list-trees-backtracking.md#11.1.8	—	—	—	—	—
+lc:0449	Serialize and Deserialize BST	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0450	Delete Node in a BST	—	11.2.11	raw/list/11_linked-list-trees-backtracking.md#11.2.11	—	—	—	—	—
+lc:0457	Circular Array Loop	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:0460	LFU Cache	—	11.1.10	raw/list/11_linked-list-trees-backtracking.md#11.1.10	—	—	—	—	—
+lc:0473	Matchsticks to Square	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0488	Zuma Game	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0491	Non-decreasing Subsequences	—	11.4.6	raw/list/11_linked-list-trees-backtracking.md#11.4.6	—	—	—	—	—
+lc:0494	Target Sum	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:0501	Find Mode in Binary Search Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0508	Most Frequent Subtree Sum	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0510	Inorder Successor in BST II	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0513	Find Bottom Left Tree Value	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0515	Find Largest Value in Each Tree Row	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0530	Minimum Absolute Difference in BST	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0536	Construct Binary Tree from String	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:0538	Convert BST to Greater Tree	—	11.2.5	raw/list/11_linked-list-trees-backtracking.md#11.2.5	—	—	—	—	—
+lc:0543	Diameter of Binary Tree	—	11.2.6	raw/list/11_linked-list-trees-backtracking.md#11.2.6	—	—	—	—	—
+lc:0545	Boundary of Binary Tree	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:0549	Binary Tree Longest Consecutive Sequence II	—	11.2.6	raw/list/11_linked-list-trees-backtracking.md#11.2.6	—	—	—	—	—
+lc:0558	Logical OR of Two Binary Grids Represented as Quad-Trees	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:0559	Maximum Depth of N-ary Tree	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:0563	Binary Tree Tilt	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0572	Subtree of Another Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0582	Kill Process	—	11.3.1	raw/list/11_linked-list-trees-backtracking.md#11.3.1	—	—	—	—	—
+lc:0589	N-ary Tree Preorder Traversal	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:0590	N-ary Tree Postorder Traversal	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:0606	Construct String from Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0617	Merge Two Binary Trees	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0623	Add One Row to Tree	—	11.2.2|11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.2|raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0637	Average of Levels in Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0638	Shopping Offers	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0652	Find Duplicate Subtrees	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0653	Two Sum IV - Input is a BST	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0654	Maximum Binary Tree	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:0655	Print Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0662	Maximum Width of Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0663	Equal Tree Partition	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0666	Path Sum IV	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0669	Trim a Binary Search Tree	—	11.2.11	raw/list/11_linked-list-trees-backtracking.md#11.2.11	—	—	—	—	—
+lc:0671	Second Minimum Node In a Binary Tree	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:0679	24 Game	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0687	Longest Univalue Path	—	11.2.6	raw/list/11_linked-list-trees-backtracking.md#11.2.6	—	—	—	—	—
+lc:0690	Employee Importance	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:0691	Stickers to Spell Word	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0700	Search in a Binary Search Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0701	Insert into a Binary Search Tree	—	11.2.11	raw/list/11_linked-list-trees-backtracking.md#11.2.11	—	—	—	—	—
+lc:0707	Design Linked List	—	11.1.10	raw/list/11_linked-list-trees-backtracking.md#11.1.10	—	—	—	—	—
+lc:0708	Insert into a Sorted Circular Linked List	—	11.1.3	raw/list/11_linked-list-trees-backtracking.md#11.1.3	—	—	—	—	—
+lc:0725	Split Linked List in Parts	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:0742	Closest Leaf in a Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0756	Pyramid Transition Matrix	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0776	Split BST	—	11.2.11	raw/list/11_linked-list-trees-backtracking.md#11.2.11	—	—	—	—	—
+lc:0783	Minimum Distance Between BST Nodes	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0784	Letter Case Permutation	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:0805	Split Array With Same Average	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:0814	Binary Tree Pruning	—	11.2.4	raw/list/11_linked-list-trees-backtracking.md#11.2.4	—	—	—	—	—
+lc:0817	Linked List Components	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:0863	All Nodes Distance K in Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0865	Smallest Subtree with all the Deepest Nodes	—	11.2.5	raw/list/11_linked-list-trees-backtracking.md#11.2.5	—	—	—	—	—
+lc:0872	Leaf-Similar Trees	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:0876	Middle of the Linked List	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:0880	Decoded String at Index	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:0889	Construct Binary Tree from Preorder and Postorder Traversal	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:0897	Increasing Order Search Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0912	Sort an Array	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:0919	Complete Binary Tree Inserter	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0932	Beautiful Array	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:0938	Range Sum of BST	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:0951	Flip Equivalent Binary Trees	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0956	Tallest Billboard	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:0958	Check Completeness of a Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0965	Univalued Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:0967	Numbers With Same Consecutive Differences	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0968	Binary Tree Cameras	—	11.2.12	raw/list/11_linked-list-trees-backtracking.md#11.2.12	—	—	—	—	—
+lc:0971	Flip Binary Tree To Match Preorder Traversal	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:0979	Distribute Coins in Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0980	Unique Paths III	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:0987	Vertical Order Traversal of a Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:0988	Smallest String Starting From Leaf	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:0993	Cousins in Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:0998	Maximum Binary Tree II	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:1008	Construct Binary Search Tree from Preorder Traversal	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:1015	Smallest Integer Divisible by K	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:1019	Next Greater Node In Linked List	—	11.1.10	raw/list/11_linked-list-trees-backtracking.md#11.1.10	—	—	—	—	—
+lc:1022	Sum of Root To Leaf Binary Numbers	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:1026	Maximum Difference Between Node and Ancestor	—	11.2.2|11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.2|raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1028	Recover a Tree From Preorder Traversal	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:1038	Binary Search Tree to Greater Sum Tree	—	11.2.5	raw/list/11_linked-list-trees-backtracking.md#11.2.5	—	—	—	—	—
+lc:1079	Letter Tile Possibilities	—	11.4.6	raw/list/11_linked-list-trees-backtracking.md#11.4.6	—	—	—	—	—
+lc:1080	Insufficient Nodes in Root to Leaf Paths	—	11.2.5	raw/list/11_linked-list-trees-backtracking.md#11.2.5	—	—	—	—	—
+lc:1088	Confusing Number II	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:1104	Path In Zigzag Labelled Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:1110	Delete Nodes And Return Forest	—	11.2.4	raw/list/11_linked-list-trees-backtracking.md#11.2.4	—	—	—	—	—
+lc:1120	Maximum Average Subtree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1123	Lowest Common Ancestor of Deepest Leaves	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:1145	Binary Tree Coloring Game	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1161	Maximum Level Sum of a Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:1171	Remove Zero Sum Consecutive Nodes from Linked List	—	11.1.10	raw/list/11_linked-list-trees-backtracking.md#11.1.10	—	—	—	—	—
+lc:1206	Design Skiplist	—	11.1.10	raw/list/11_linked-list-trees-backtracking.md#11.1.10	—	—	—	—	—
+lc:1214	Two Sum BSTs	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:1219	Path with Maximum Gold	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:1239	Maximum Length of a Concatenated String with Unique Characters	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:1240	Tiling a Rectangle with the Fewest Squares	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:1245	Tree Diameter	—	11.3.5	raw/list/11_linked-list-trees-backtracking.md#11.3.5	—	—	—	—	—
+lc:1255	Maximum Score Words Formed by Letters	—	11.4.2|11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.2|raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:1261	Find Elements in a Contaminated Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:1265	Print Immutable Linked List in Reverse	—	11.1.11	raw/list/11_linked-list-trees-backtracking.md#11.1.11	—	—	—	—	—
+lc:1273	Delete Tree Nodes	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:1286	Iterator for Combination	—	11.4.4	raw/list/11_linked-list-trees-backtracking.md#11.4.4	—	—	—	—	—
+lc:1290	Convert Binary Number in a Linked List to Integer	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:1302	Deepest Leaves Sum	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:1305	All Elements in Two Binary Search Trees	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:1307	Verbal Arithmetic Puzzle	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:1315	Sum of Nodes with Even-Valued Grandparent	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:1325	Delete Leaves With a Given Value	—	11.2.4	raw/list/11_linked-list-trees-backtracking.md#11.2.4	—	—	—	—	—
+lc:1339	Maximum Product of Splitted Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1367	Linked List in Binary Tree	—	11.2.14	raw/list/11_linked-list-trees-backtracking.md#11.2.14	—	—	—	—	—
+lc:1372	Longest ZigZag Path in a Binary Tree	—	11.2.2|11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.2|raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1373	Maximum Sum BST in Binary Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:1376	Time Needed to Inform All Employees	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:1377	Frog Position After T Seconds	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:1379	Find a Corresponding Node of a Binary Tree in a Clone of That Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1382	Balance a Binary Search Tree	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:1415	The k-th Lexicographical String of All Happy Strings of Length n	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:1430	Check If a String Is a Valid Sequence from Root to Leaves Path in a Binary Tree	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:1443	Minimum Time to Collect All Apples in a Tree	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:1448	Count Good Nodes in Binary Tree	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:1457	Pseudo-Palindromic Paths in a Binary Tree	—	11.2.7	raw/list/11_linked-list-trees-backtracking.md#11.2.7	—	—	—	—	—
+lc:1466	Reorder Routes to Make All Paths Lead to the City Zero	—	11.3.1	raw/list/11_linked-list-trees-backtracking.md#11.3.1	—	—	—	—	—
+lc:1469	Find All The Lonely Nodes	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:1474	Delete N Nodes After M Nodes of a Linked List	—	11.1.5	raw/list/11_linked-list-trees-backtracking.md#11.1.5	—	—	—	—	—
+lc:1483	Kth Ancestor of a Tree Node	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:1485	Clone Binary Tree With Random Pointer	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:1490	Clone N-ary Tree	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:1506	Find Root of N-Ary Tree	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:1516	Move Sub-Tree of N-Ary Tree	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:1519	Number of Nodes in the Sub-Tree With the Same Label	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:1522	Diameter of N-Ary Tree	—	11.2.15	raw/list/11_linked-list-trees-backtracking.md#11.2.15	—	—	—	—	—
+lc:1530	Number of Good Leaf Nodes Pairs	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1545	Find Kth Bit in Nth Binary String	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:1586	Binary Search Tree Iterator II	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:1593	Split a String Into the Max Number of Unique Substrings	—	11.4.3	raw/list/11_linked-list-trees-backtracking.md#11.4.3	—	—	—	—	—
+lc:1597	Build Binary Expression Tree From Infix Expression	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:1601	Maximum Number of Achievable Transfer Requests	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:1602	Find Nearest Right Node in Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:1609	Even Odd Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:1612	Check If Two Expression Trees are Equivalent	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:1617	Count Subtrees With Max Distance Between Cities	—	11.3.5|11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.3.5|raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:1628	Design an Expression Tree With Evaluate Function	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:1634	Add Two Polynomials Represented as Linked Lists	—	11.1.8	raw/list/11_linked-list-trees-backtracking.md#11.1.8	—	—	—	—	—
+lc:1644	Lowest Common Ancestor of a Binary Tree II	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:1650	Lowest Common Ancestor of a Binary Tree III	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:1660	Correct a Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:1666	Change the Root of a Binary Tree	—	11.2.11	raw/list/11_linked-list-trees-backtracking.md#11.2.11	—	—	—	—	—
+lc:1669	Merge In Between Linked Lists	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:1676	Lowest Common Ancestor of a Binary Tree IV	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:1718	Construct the Lexicographically Largest Valid Sequence	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:1719	Number Of Ways To Reconstruct A Tree	—	11.3.13	raw/list/11_linked-list-trees-backtracking.md#11.3.13	—	—	—	—	—
+lc:1721	Swapping Nodes in a Linked List	—	11.1.5	raw/list/11_linked-list-trees-backtracking.md#11.1.5	—	—	—	—	—
+lc:1740	Find Distance in a Binary Tree	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:1755	Closest Subsequence Sum	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:1766	Tree of Coprimes	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:1836	Remove Duplicates From an Unsorted Linked List	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:1849	Splitting a String Into Descending Consecutive Values	—	11.4.3	raw/list/11_linked-list-trees-backtracking.md#11.4.3	—	—	—	—	—
+lc:1863	Sum of All Subset XOR Totals	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:1902	Depth of BST Given Insertion Order	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:1932	Merge BSTs to Create Single BST	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:1973	Count Nodes Equal to Sum of Descendants	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:2002	Maximum Product of the Length of Two Palindromic Subsequences	—	11.4.2|11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.2|raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:2003	Smallest Missing Genetic Value in Each Subtree	—	11.3.10	raw/list/11_linked-list-trees-backtracking.md#11.3.10	—	—	—	—	—
+lc:2005	Subtree Removal Game with Fibonacci Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:2014	Longest Subsequence Repeated k Times	—	11.4.6	raw/list/11_linked-list-trees-backtracking.md#11.4.6	—	—	—	—	—
+lc:2035	Partition Array Into Two Arrays to Minimize Sum Difference	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:2044	Count Number of Maximum Bitwise-OR Subsets	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:2046	Sort Linked List Already Sorted Using Absolute Values	—	11.1.3	raw/list/11_linked-list-trees-backtracking.md#11.1.3	—	—	—	—	—
+lc:2049	Count Nodes With the Highest Score	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:2056	Number of Valid Move Combinations On Chessboard	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:2058	Find the Minimum and Maximum Number of Nodes Between Critical Points	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:2074	Reverse Nodes in Even Length Groups	—	11.1.4	raw/list/11_linked-list-trees-backtracking.md#11.1.4	—	—	—	—	—
+lc:2094	Finding 3-Digit Even Numbers	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:2095	Delete the Middle Node of a Linked List	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:2096	Step-By-Step Directions From a Binary Tree Node to Another	—	11.2.8	raw/list/11_linked-list-trees-backtracking.md#11.2.8	—	—	—	—	—
+lc:2130	Maximum Twin Sum of a Linked List	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:2151	Maximum Good People Based on Statements	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:2174	Remove All Ones With Row and Column Flips II	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:2181	Merge Nodes in Between Zeros	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:2196	Create Binary Tree From Descriptions	—	11.2.10	raw/list/11_linked-list-trees-backtracking.md#11.2.10	—	—	—	—	—
+lc:2212	Maximum Points in an Archery Competition	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:2246	Longest Path With Different Adjacent Characters	—	11.3.5	raw/list/11_linked-list-trees-backtracking.md#11.3.5	—	—	—	—	—
+lc:2265	Count Nodes Equal to Average of Subtree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:2277	Closest Node to Path in Tree	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:2313	Minimum Flips in Binary Tree to Get Result	—	11.2.12	raw/list/11_linked-list-trees-backtracking.md#11.2.12	—	—	—	—	—
+lc:2322	Minimum Score After Removals on a Tree	—	11.3.7	raw/list/11_linked-list-trees-backtracking.md#11.3.7	—	—	—	—	—
+lc:2331	Evaluate Boolean Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:2368	Reachable Nodes With Restrictions	—	11.3.1	raw/list/11_linked-list-trees-backtracking.md#11.3.1	—	—	—	—	—
+lc:2385	Amount of Time for Binary Tree to Be Infected	—	11.2.6	raw/list/11_linked-list-trees-backtracking.md#11.2.6	—	—	—	—	—
+lc:2386	Find the K-Sum of an Array	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:2397	Maximum Rows Covered by Columns	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:2415	Reverse Odd Levels of Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:2421	Number of Good Paths	—	11.3.13	raw/list/11_linked-list-trees-backtracking.md#11.3.13	—	—	—	—	—
+lc:2440	Create Components With Same Value	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:2445	Number of Nodes With Value One	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:2458	Height of Binary Tree After Subtree Removal Queries	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:2467	Most Profitable Path in a Tree	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:2471	Minimum Number of Operations to Sort a Binary Tree by Level	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:2476	Closest Nodes Queries in a Binary Search Tree	—	11.2.9	raw/list/11_linked-list-trees-backtracking.md#11.2.9	—	—	—	—	—
+lc:2477	Minimum Fuel Cost to Report to the Capital	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:2479	Maximum XOR of Two Non-Overlapping Subtrees	—	11.3.13	raw/list/11_linked-list-trees-backtracking.md#11.3.13	—	—	—	—	—
+lc:2487	Remove Nodes From Linked List	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:2509	Cycle Length Queries in a Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:2538	Difference Between Maximum and Minimum Price Sum	—	11.3.5	raw/list/11_linked-list-trees-backtracking.md#11.3.5	—	—	—	—	—
+lc:2583	Kth Largest Sum in a Binary Tree	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:2597	The Number of Beautiful Subsets	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:2603	Collect Coins in a Tree	—	11.3.6	raw/list/11_linked-list-trees-backtracking.md#11.3.6	—	—	—	—	—
+lc:2641	Cousins in Binary Tree II	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:2646	Minimize the Total Price of the Trips	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:2664	The Knight’s Tour	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:2673	Make Costs of Paths Equal in a Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:2674	Split a Circular Linked List	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:2689	Extract Kth Character From The Rope Tree	—	11.2.2	raw/list/11_linked-list-trees-backtracking.md#11.2.2	—	—	—	—	—
+lc:2698	Find the Punishment Number of an Integer	—	11.4.3	raw/list/11_linked-list-trees-backtracking.md#11.4.3	—	—	—	—	—
+lc:2764	Is Array a Preorder of Some ‌Binary Tree	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lc:2773	Height of Special Binary Tree	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lc:2791	Count Paths That Can Form a Palindrome in a Tree	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:2792	Count Nodes That Are Great Enough	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:2807	Insert Greatest Common Divisors in Linked List	—	11.1.3	raw/list/11_linked-list-trees-backtracking.md#11.1.3	—	—	—	—	—
+lc:2816	Double a Number Represented as a Linked List	—	11.1.8	raw/list/11_linked-list-trees-backtracking.md#11.1.8	—	—	—	—	—
+lc:2836	Maximize Value of Function in a Ball Passing Game	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:2846	Minimum Edge Weight Equilibrium Queries in a Tree	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:2850	Minimum Moves to Spread Stones Over Grid	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:2867	Count Valid Paths in a Tree	—	11.3.13	raw/list/11_linked-list-trees-backtracking.md#11.3.13	—	—	—	—	—
+lc:2872	Maximum Number of K-Divisible Components	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:2959	Number of Possible Sets of Closing Branches	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lc:2973	Find Number of Coins to Place in Tree Nodes	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:3004	Maximum Subtree of the Same Color	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:3062	Winner of the Linked List Game	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:3063	Linked List Frequency	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:3067	Count Pairs of Connectable Servers in a Weighted Tree Network	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:3157	Find the Level of Tree with Minimum Sum	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lc:3203	Find Minimum Diameter After Merging Two Trees	—	11.3.5	raw/list/11_linked-list-trees-backtracking.md#11.3.5	—	—	—	—	—
+lc:3211	Generate Binary Strings Without Adjacent Zeros	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:3217	Delete Nodes From Linked List Present in Array	—	11.1.2	raw/list/11_linked-list-trees-backtracking.md#11.1.2	—	—	—	—	—
+lc:3249	Count the Number of Good Nodes	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:3263	Convert Doubly Linked List to Array I	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:3267	Count Almost Equal Pairs II	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:3294	Convert Doubly Linked List to Array II	—	11.1.1	raw/list/11_linked-list-trees-backtracking.md#11.1.1	—	—	—	—	—
+lc:3307	Find the K-th Character in String Game II	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:3313	Find the Last Marked Nodes in Tree	—	11.3.5	raw/list/11_linked-list-trees-backtracking.md#11.3.5	—	—	—	—	—
+lc:3319	K-th Largest Perfect Subtree Size in Binary Tree	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lc:3327	Check if DFS Strings Are Palindromes	—	11.3.7	raw/list/11_linked-list-trees-backtracking.md#11.3.7	—	—	—	—	—
+lc:3331	Find Subtree Sizes After Changes	—	11.3.4	raw/list/11_linked-list-trees-backtracking.md#11.3.4	—	—	—	—	—
+lc:3372	Maximize the Number of Target Nodes After Connecting Trees I	—	11.3.2|11.3.11	raw/list/11_linked-list-trees-backtracking.md#11.3.2|raw/list/11_linked-list-trees-backtracking.md#11.3.11	—	—	—	—	—
+lc:3373	Maximize the Number of Target Nodes After Connecting Trees II	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:3376	Minimum Time to Break Locks I	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:3425	Longest Special Path	—	11.3.12	raw/list/11_linked-list-trees-backtracking.md#11.3.12	—	—	—	—	—
+lc:3437	Permutations III	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:3464	Maximize the Distance Between Points on a Square	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:3486	Longest Special Path II	—	11.3.12	raw/list/11_linked-list-trees-backtracking.md#11.3.12	—	—	—	—	—
+lc:3509	Maximum Product of Subsequences With an Alternating Sum Equal to K	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:3515	Shortest Path in a Weighted Tree	—	11.3.7	raw/list/11_linked-list-trees-backtracking.md#11.3.7	—	—	—	—	—
+lc:3528	Unit Conversion I	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:3534	Path Existence Queries in a Graph II	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:3535	Unit Conversion II	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:3537	Fill a Special Grid	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:3553	Minimum Weighted Subgraph With the Required Paths II	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:3558	Number of Ways to Assign Edge Weights I	—	11.3.3	raw/list/11_linked-list-trees-backtracking.md#11.3.3	—	—	—	—	—
+lc:3559	Number of Ways to Assign Edge Weights II	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:3565	Sequential Grid Path Cover	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:3566	Partition Array into Two Equal Product Subsets	—	11.4.2|11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.2|raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:3575	Maximum Good Subtree Score	—	11.3.10	raw/list/11_linked-list-trees-backtracking.md#11.3.10	—	—	—	—	—
+lc:3585	Find Weighted Median Node in Tree	—	11.3.8	raw/list/11_linked-list-trees-backtracking.md#11.3.8	—	—	—	—	—
+lc:3590	Kth Smallest Path XOR Sum	—	11.3.7|11.3.10	raw/list/11_linked-list-trees-backtracking.md#11.3.7|raw/list/11_linked-list-trees-backtracking.md#11.3.10	—	—	—	—	—
+lc:3593	Minimum Increments to Equalize Leaf Paths	—	11.3.3|11.3.4	raw/list/11_linked-list-trees-backtracking.md#11.3.3|raw/list/11_linked-list-trees-backtracking.md#11.3.4	—	—	—	—	—
+lc:3614	Process String with Special Operations II	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:3646	Next Special Palindrome Number	—	11.4.6	raw/list/11_linked-list-trees-backtracking.md#11.4.6	—	—	—	—	—
+lc:3669	Balanced K-Factor Decomposition	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lc:3786	Total Sum of Interaction Cost in Tree Groups	—	11.3.9	raw/list/11_linked-list-trees-backtracking.md#11.3.9	—	—	—	—	—
+lc:3787	Find Diameter Endpoints of a Tree	—	11.3.5	raw/list/11_linked-list-trees-backtracking.md#11.3.5	—	—	—	—	—
+lc:3790	Smallest All-Ones Multiple	—	11.1.6	raw/list/11_linked-list-trees-backtracking.md#11.1.6	—	—	—	—	—
+lc:3799	Word Squares II	—	11.4.5	raw/list/11_linked-list-trees-backtracking.md#11.4.5	—	—	—	—	—
+lc:3801	Minimum Cost to Merge Sorted Lists	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lc:3812	Minimum Edge Toggles on a Tree	—	11.3.3|11.3.6	raw/list/11_linked-list-trees-backtracking.md#11.3.3|raw/list/11_linked-list-trees-backtracking.md#11.3.6	—	—	—	—	—
+lc:3820	Pythagorean Distance Nodes in a Tree	—	11.3.2	raw/list/11_linked-list-trees-backtracking.md#11.3.2	—	—	—	—	—
+lc:3831	Median of a Binary Search Tree Level	—	11.2.13	raw/list/11_linked-list-trees-backtracking.md#11.2.13	—	—	—	—	—
+lcp:0005	LCP 05. 发 LeetCoin	—	11.3.7	raw/list/11_linked-list-trees-backtracking.md#11.3.7	—	—	—	—	—
+lcp:0010	LCP 10. 二叉树任务调度	—	11.2.12	raw/list/11_linked-list-trees-backtracking.md#11.2.12	—	—	—	—	—
+lcp:0026	LCP 26. 导航装置	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lcp:0034	LCP 34. 二叉树染色	—	11.2.12	raw/list/11_linked-list-trees-backtracking.md#11.2.12	—	—	—	—	—
+lcp:0044	LCP 44. 开幕式焰火	—	11.2.1	raw/list/11_linked-list-trees-backtracking.md#11.2.1	—	—	—	—	—
+lcp:0051	LCP 51. 烹饪料理	—	11.4.2	raw/list/11_linked-list-trees-backtracking.md#11.4.2	—	—	—	—	—
+lcp:0058	LCP 58. 积木拼接	—	11.4.7	raw/list/11_linked-list-trees-backtracking.md#11.4.7	—	—	—	—	—
+lcp:0060	LCP 60. 力扣泡泡龙	—	11.2.16	raw/list/11_linked-list-trees-backtracking.md#11.2.16	—	—	—	—	—
+lcp:0064	LCP 64. 二叉树灯饰	—	11.2.12	raw/list/11_linked-list-trees-backtracking.md#11.2.12	—	—	—	—	—
+lcp:0067	LCP 67. 装饰树	—	11.2.3	raw/list/11_linked-list-trees-backtracking.md#11.2.3	—	—	—	—	—
+lcp:0082	LCP 82. 万灵之树	—	11.4.8	raw/list/11_linked-list-trees-backtracking.md#11.4.8	—	—	—	—	—
+lcr:0029	LCR 029. 循环有序列表的插入	—	11.1.3	raw/list/11_linked-list-trees-backtracking.md#11.1.3	—	—	—	—	—

@@ -24,6 +24,7 @@ You are the maintainer of this LeetCode wiki. You read from `/raw/` (immutable â
     /11_Linked_List_Trees_and_Backtracking/
     /12_Strings/
   index.md                   # Full catalog of all wiki pages, organized by pattern
+  problem-registry.tsv       # Normalized inventory of every listed problem
   log.md                     # Append-only log of all operations
 ```
 
@@ -229,6 +230,7 @@ Triggered when the user asks a question about patterns, problems, or strategies.
 1. Read `index.md` to identify relevant pattern pages (pattern directory only)
 2. Read the relevant pattern pages
 3. If looking for a specific problem, use `rg --files wiki/problems` or shell globbing for `wiki/problems/XXXX-*`
+   - For a complete list of problems under a pattern, query `wiki/problem-registry.tsv` by its `patterns` column
 4. Synthesize an answer with wikilink citations
 4. If the answer is non-trivial (a comparison, analysis, or new connection), offer to file it as a new wiki page
 
@@ -310,10 +312,24 @@ When the user solves a pending problem:
 Triggered when the user asks to enrich, fill, or complete a pattern page from `/raw/list/`.
 
 1. Treat the raw list as taxonomy and reference material, not as a request to register problems
-2. Update only the pattern page's conceptual sections: When to recognize, Template, Variants, and Common mistakes
-3. Keep the Problems table limited to pages that already exist in `/wiki/problems/`
-4. Do not create problem pages, pending stubs, or new Problems-table rows unless the user explicitly asks to ingest, register, backfill, or add problems as pending
-5. Update `last_updated` and append to `log.md`
+2. Normalize every entry from the requested section into `wiki/problem-registry.tsv`; merge duplicate keys, patterns, and source references
+3. Update the pattern page's conceptual sections: When to recognize, Template, Variants, and Common mistakes
+4. Keep the Problems table user-curated: append a row only when the user explicitly names the problem; never infer or bulk-add meaningful or classic problems
+5. Do not create problem pages or pending stubs unless the user explicitly asks to ingest, register, backfill, or add problems as pending
+6. Update `last_updated` and append to `log.md`
+
+### Problem Registry
+
+`wiki/problem-registry.tsv` is the normalized inventory of all problems imported from `/raw/list/`. It is visible, user-editable, and has one row per unique problem.
+
+- `key` is stable and unique: `lc:0104`, `lcp:0044`, or `lcr:0029`
+- `patterns` and `source_refs` are pipe-separated fields and may contain multiple values
+- `curated_for` records pattern tables where the user has selected the problem as an anchor
+- `personal_difficulty`, `status`, `backfill`, and `notes` mirror the per-problem metadata shown in a pattern page's Problems table
+- Use `â€”` for registry metadata that is not known yet; keep pattern-specific teaching notes on the pattern page
+- On any raw-list import, deduplicate by `key`; merge pattern and source-reference values instead of adding a second row
+- When the user explicitly adds a problem to a pattern page's Problems table, append that pattern shorthand to the registry row's `curated_for` field
+- To query a pattern, match the exact shorthand within the `patterns` field; do not rely on the curated Problems tables for exhaustive results
 
 ### Lint
 
